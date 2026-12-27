@@ -1,0 +1,9 @@
+[
+ {"name": "Traiteur A (synthetic)", "email": "a@example.test", "contacted_at": "2027-01-11T09:00:00Z",
+  "reply": "Hello, yes we are available on Thursday 14 January at noon. Our lunch box is 22 € per person, so 880 € for 40. Delivery and cutlery are included. Drinks are extra. Vegan: yes, we can do 2 vegan boxes. Minimum order is 300 €. A deposit of 30% is required."},
+ {"name": "Traiteur B (synthetic)", "email": "b@example.test", "contacted_at": "2027-01-11T09:00:00Z",
+  "reply": "Bonjour, we can do it. Buffet from 28 € per person, depends on the menu chosen. Availability on the 14th is fine. Gluten-free: no, our kitchen cannot guarantee it. Drinks included."},
+ {"name": "Traiteur C (synthetic)", "email": "c@example.test", "contacted_at": "2027-01-11T09:00:00Z",
+  "reply": "Sorry, we are fully booked that week."},
+ {"name": "Traiteur D (synthetic)", "email": "d@example.test", "contacted_at": "2027-01-11T09:00:00Z", "attempts": ["2027-01-11T09:00:00Z", "2027-01-12T09:00:00Z (follow-up)"]}
+]
