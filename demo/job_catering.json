@@ -1,0 +1,18 @@
+{
+ "summary": "Office lunch for 40, drop-off catering, Thursday 14 Jan 2027 12:00, Lyon 3e; 2 vegan, 1 gluten-free",
+ "subject": "drop-off lunch for 40, Thu 14 Jan",
+ "window": "48 h (synthetic test)",
+ "budget_max": 1000,
+ "dietary": [
+  "vegan (2)",
+  "gluten-free (1)"
+ ],
+ "questions": [
+  "Can you deliver a drop-off lunch for 40 people on Thursday 14 January 2027 at 12:00 in Lyon 3e?",
+  "What is the price per person and the total, and what is included (drinks, cutlery, delivery)?",
+  "Can you provide 2 vegan meals? (yes/no)",
+  "Can you provide 1 gluten-free meal, prepared separately? (yes/no)",
+  "Is there a minimum spend, a deposit, or a cancellation policy?"
+ ],
+ "headcount": 40
+}
